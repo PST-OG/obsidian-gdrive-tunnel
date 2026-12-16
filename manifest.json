@@ -1,0 +1,10 @@
+{
+  "id": "gdrive-tunnel",
+  "name": "Google Drive Tunnel",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Directly browse, read, and edit your Obsidian vault stored in Google Drive on demand without downloading the whole vault to local storage.",
+  "author": "Peak Super Tech",
+  "authorUrl": "https://github.com/PST-OG",
+  "isDesktopOnly": false
+}
